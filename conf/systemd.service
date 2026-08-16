@@ -4,6 +4,7 @@ After=network.target
 
 [Service]
 Type=simple
+User=root
 Environment=NODE_ENV=production
 Environment=PORT=__PORT__
 Environment=HOSTNAME=127.0.0.1

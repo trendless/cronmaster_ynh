@@ -21,7 +21,7 @@ ynh_backup "/etc/nginx/conf.d/$domain.d/$app.conf"
 #=================================================
 # BACKUP VARIOUS FILES
 #=================================================
-ynh_backup 
+#ynh_backup 
 
 #=================================================
 # END OF SCRIPT

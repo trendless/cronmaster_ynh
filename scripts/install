@@ -15,7 +15,7 @@ ynh_setup_source --dest_dir="$install_dir"
 
 mkdir "$install_dir/data"
 
-chown -R "$app:$app" "$install_dir"
+chown -R "root:root" "$install_dir"
 
 #=================================================
 # SYSTEM CONFIGURATION
